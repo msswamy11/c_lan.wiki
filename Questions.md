@@ -14,7 +14,7 @@ Q: C program to Find first set bit from LSB in given integer.
 	`}`
 `}`
 
-`int main()`
+`int main()` <br />
 `{`
 	`int num;`
 	`for(int i=0; i < (sizeof(num)*8) && (! ((num >> i) && 1)) ; i++);`
