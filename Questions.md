@@ -15,9 +15,7 @@ int main()
 int main()
 {
 	int num;
-	
 	for(int i=0; i < (sizeof(num)*8) && (! ((num >> i) && 1)) ; i++);
-	
 	i - value is First LSB set bit index 
 }
 
@@ -27,7 +25,6 @@ Q: C program to Find first set bit from MSB in given number.
 int main()
 {
 	int num;
-	
 	for(int i = ((sizeof(num)*8)-1) ; i >= 0 ; i--)
 	{
 		if((num >> i) && 1) {
@@ -48,7 +45,8 @@ int main()
 =>  int a[3][4] = {1, 2, 3, 4, 4, 3, 2, 1, 7, 8, 9, 0}; what is a+1, and &a+1    ??
 => int (*ptr)[10];  ptr is a pointer to an array of 10 integers
 
-=> Variable arguments:
+=> Variable arguments
+
 int sum(int count, ...)
 {
 	int sum = 0;
