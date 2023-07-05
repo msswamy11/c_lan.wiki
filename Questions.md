@@ -36,16 +36,16 @@ int main()
 
 => Memory holes.
 
-=> Memory fragmentation
+Q:  Memory fragmentation
 	In static memory - Structure holes.
 	In dynamic memory - on heap.  -> https://chortle.ccsu.edu/assemblytutorial/chapter-33/ass33_3.html
 	
 	
-=> Dangling pointer
-=>  int a[3][4] = {1, 2, 3, 4, 4, 3, 2, 1, 7, 8, 9, 0}; what is a+1, and &a+1    ??
-=> int (*ptr)[10];  ptr is a pointer to an array of 10 integers
+Q:  Dangling pointer
+Q:   int a[3][4] = {1, 2, 3, 4, 4, 3, 2, 1, 7, 8, 9, 0}; what is a+1, and &a+1    ??
+Q:  int (*ptr)[10];  ptr is a pointer to an array of 10 integers
 
-=> Variable arguments
+Q:  Variable arguments
 
 int sum(int count, ...)
 {
