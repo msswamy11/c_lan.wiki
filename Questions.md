@@ -14,14 +14,14 @@ Q: C program to Find first set bit from LSB in given integer.
 	`}`
 `}`
 
-`int main()`
-`{`
-	`int num;`
+`int main()
+{
+	int num;
 	
-	`for(int i=0; i < (sizeof(num)*8) && (! ((num >> i) && 1)) ; i++);`
+	for(int i=0; i < (sizeof(num)*8) && (! ((num >> i) && 1)) ; i++);
 	
-	`i - value is First LSB set bit index `
-`}`
+	i - value is First LSB set bit index 
+}`
 
 
 Q: C program to Find first set bit from MSB in given number.
